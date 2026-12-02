@@ -14,6 +14,10 @@ To craft moments of pure joy and celebration by combining the finest baking ingr
 🩰 Brand Idea Description
 The core concept behind our brand identity balances romantic coquette details with a warm pastry-shop aesthetic. Using soft pastel color schemes, warm fonts, and floral details, we create an atmosphere of lighthearted charm, comfort, and premium sweetness.
 
+🌟 Core Focus
+Bringing sweet treats and fresh flowers together, our platform makes it simple to order cookies, pastries, and bouquets from one website.
+
+
 ## Group Information
 * **Group Number:** 4
 * **Member 1:** WANIA AMIR (F26BSCS040)
